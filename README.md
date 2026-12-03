@@ -67,7 +67,7 @@ Repository*, 2014, <https://doi.org/10.24432/C5K306>.
 The original `bank-names.txt` also requests citation of the earlier study associated
 with this version:
 
-Moro, Sérgio, Ricardo Laureano, and Paulo Cortez. “Using Data Mining for Bank Direct
+Moro, Sérgio, Raul M. S. Laureano, and Paulo Cortez. “Using Data Mining for Bank Direct
 Marketing: An Application of the CRISP-DM Methodology.” *Proceedings of the European
 Simulation and Modelling Conference*, 2011, pp. 117–121.
 <https://hdl.handle.net/1822/14838>.
